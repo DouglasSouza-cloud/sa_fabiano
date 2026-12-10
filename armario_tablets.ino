@@ -28,8 +28,6 @@
 //  RC522 — pino SDA (também chamado SS): um DIFERENTE para cada leitor.
 //  É ele que diz ao ESP32 com qual dos 4 leitores ele está falando:
 //      Leitor do TABLET 1  (rfid1 no Wokwi)  ->  GPIO 5
-//      Leitor do TABLET 2  (rfid2 no Wokwi)  ->  GPIO 16
-//      Leitor do TABLET 3  (rfid3 no Wokwi)  ->  GPIO 17
 //      Leitor do CRACHÁ    (rfid4 no Wokwi)  ->  GPIO 22
 //
 //  SERVO (a "porta"):
